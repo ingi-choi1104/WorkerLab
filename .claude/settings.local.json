@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd:*)",
+      "Bash(flutter pub:*)",
+      "Bash(flutter analyze:*)",
+      "WebSearch",
+      "WebFetch(domain:www.shoplworks.com)",
+      "Bash(flutter clean:*)",
+      "Bash(dart run:*)",
+      "Bash(xargs grep:*)",
+      "Bash(keytool:*)",
+      "Bash(flutter build:*)"
+    ]
+  }
+}
