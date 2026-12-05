@@ -10,7 +10,8 @@
       "Bash(dart run:*)",
       "Bash(xargs grep:*)",
       "Bash(keytool:*)",
-      "Bash(flutter build:*)"
+      "Bash(flutter build:*)",
+      "Bash(gh repo:*)"
     ]
   }
 }
